@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jasmeetverma57-crypto.github.io/Jasmeet-3D-2D-Game-Development/sitemap.xml
