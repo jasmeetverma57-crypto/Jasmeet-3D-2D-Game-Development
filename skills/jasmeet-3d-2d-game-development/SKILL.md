@@ -6,7 +6,7 @@ compatibility: Designed for AI coding agents that support the Agent Skills forma
 metadata:
   display_name: "Jasmeet-3D-2D-Game-Development"
   author: "Jasmeet"
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Jasmeet-3D-2D-Game-Development
@@ -93,6 +93,20 @@ Plan scene structure, coordinate conventions, camera, lighting, materials, physi
 
 See [3D game development](references/3d-game-development.md).
 
+### AAA-style visual realism
+For premium high-fidelity 3D projects, choose a rendering foundation (such as Unreal Engine 5 or Unity HDRP) based on platform, team skills, engine version, and measured performance. Guide the user through art direction, greyboxing, hero assets, PBR materials, lighting, environment art, atmosphere, animation, profiling, and QA.
+
+Use advanced features selectively:
+- UE5 Nanite for supported dense static geometry; confirm current feature and platform limitations.
+- UE5 Lumen for dynamic GI/reflections where the performance and hardware budget permit.
+- Virtual Shadow Maps and World Partition where they fit the scene and streaming architecture.
+- Unity HDRP for supported high-end targets; consider URP or another mobile-friendly pipeline for mobile.
+- Temporal upscaling, ray tracing, volumetrics, and post-processing only after visual and performance validation.
+
+Do not treat these technologies as automatic realism switches. High-end results require strong original assets, lighting, animation, art direction, engineering, iteration, and target-device testing. A skill or prompt alone cannot produce a complete AAA game or guarantee GTA/COD-level results.
+
+See [AAA realism and rendering](references/aaa-realism-rendering.md), [characters and animation](references/characters-animation.md), [world building and vehicles](references/world-building-vehicles.md), and [performance and hardware budgets](references/performance-hardware-budgets.md).
+
 ### Apps and websites
 Plan navigation, responsive layouts, accessibility, input validation, authentication, API contracts, persistence, error/loading states, and deployment environment. Never expose secrets in frontend code.
 
@@ -108,6 +122,29 @@ Verify functionality, dependencies, secrets handling, permissions, data handling
 
 See [Testing, security, and deployment](references/testing-security-deployment.md).
 
+## AAA-style quality gates
+
+For a high-fidelity game, do not scale to a huge world before a polished vertical slice proves the pipeline. Include:
+- A documented target platform, resolution, frame rate, and frame-time budget.
+- A representative playable scene, not only a cinematic screenshot.
+- A repeatable high-poly/low-poly, UV, bake, PBR, collision, and import workflow.
+- Character locomotion, contact, transitions, IK, and facial/cloth systems where needed.
+- World streaming, save-state, traffic/crowd, and vehicle validation when in scope.
+- CPU/GPU/memory profiling under worst-case gameplay.
+- A tested quality fallback for lower hardware.
+- Evidence for performance claims and a list of known limitations.
+
+Use [graphics quality checklist](templates/graphics-quality-checklist.md) and [vertical slice plan](examples/vertical-slice-plan.md).
+
+## Intellectual property and asset licensing
+
+- Create original characters, maps, logos, UI, missions, sounds, and gameplay assets.
+- Do not copy or extract proprietary GTA, Call of Duty, or other commercial-game assets, code, maps, characters, logos, audio, or branding.
+- Use third-party assets only when the license permits the intended personal, public, or commercial use.
+- Record source, creator, version, license, attribution, and redistribution restrictions for each external asset.
+- Do not assume that a free download permits commercial use or redistribution.
+- Never include credentials, private user content, or unlicensed assets in this public repository.
+
 ## Project output checklist
 
 For a substantial project, provide:
@@ -119,12 +156,14 @@ For a substantial project, provide:
 - [ ] Tests or a manual verification checklist.
 - [ ] Security and privacy notes where relevant.
 - [ ] Deployment guidance and known limitations.
+- [ ] For visual projects: target hardware, visual quality gates, and performance evidence.
 
-## Templates
+## Templates and examples
 
-Use these starter templates when they help:
 - [Project brief](templates/project-brief.md)
 - [Bug report](templates/bug-report.md)
+- [Graphics quality checklist](templates/graphics-quality-checklist.md)
+- [AAA-style vertical slice plan](examples/vertical-slice-plan.md)
 
 ## Compatibility and limitations
 
@@ -135,4 +174,4 @@ This skill follows the folder-based Agent Skills convention: the skill directory
 - Display name: Jasmeet-3D-2D-Game-Development
 - Repository: https://github.com/jasmeetverma57-crypto/Jasmeet-3D-2D-Game-Development
 - Maintainer: Jasmeet
-- Skill version: 1.0.0
+- Skill version: 1.1.0
