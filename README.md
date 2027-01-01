@@ -2,21 +2,20 @@
 
 AI-assisted toolkit and skill framework for creating 2D and 3D games.
 
-> **Status:** Early-stage project. The features below are planned capabilities, not claims that every feature is already implemented.
+> **Status:** Early-stage project. The repository contains reusable guidance and templates; it does not claim to be a finished game engine or a one-click AAA game generator.
 
 ## Vision
 
-Provide reusable workflows and instructions for developers and AI coding agents to plan, build, test, and optimize games—from 2D prototypes to detailed 3D worlds.
+Provide reusable workflows for developers and AI coding agents to plan, build, test, and optimize games—from 2D prototypes to detailed 3D worlds and high-fidelity playable slices.
 
-## Planned features
+## Project areas
 
 - **2D games:** sprites, tilemaps, UI, camera systems, animation, and gameplay logic.
-- **3D games:** meshes, scenes, materials, lighting, cameras, and level design.
-- **Realistic visuals:** PBR materials, texture workflows, environment lighting, and rendering guidance.
-- **Characters:** rigging, animation, facial animation, and lip-sync workflows.
-- **World effects:** terrain, water, sky, weather, particles, fire, and smoke.
-- **Gameplay:** physics, controls, inventory, AI NPCs, audio, and multiplayer architecture.
-- **Asset pipeline:** workflows for GLB/glTF, FBX, OBJ, and USDZ where supported by the chosen tools.
+- **3D games:** meshes, scenes, materials, lighting, cameras, physics, and level design.
+- **AAA-style visuals:** PBR materials, high-detail geometry, lighting, reflections, shadows, atmosphere, and rendering workflows.
+- **Characters:** rigging, locomotion, facial animation, cloth/hair, and animation polish.
+- **Worlds and vehicles:** modular environments, streaming, terrain, weather, vehicles, traffic, and encounter spaces.
+- **Gameplay:** controls, inventory, NPC AI, audio, combat feedback, and multiplayer architecture.
 - **Quality:** debugging, profiling, optimization, accessibility, and testing.
 
 ## AI-agent automation
@@ -29,12 +28,16 @@ The goal is to support reusable instructions that can be adapted for GitHub Copi
 
 ## Included AI skill
 
-The repository includes the **Jasmeet-3D-2D-Game-Development** Agent Skill.
+The repository includes the **Jasmeet-3D-2D-Game-Development** Agent Skill, version **1.1.0**.
 
-- Main skill instructions: [SKILL.md](skills/jasmeet-3d-2d-game-development/SKILL.md)
-- Skill package guide: [Skill README](skills/jasmeet-3d-2d-game-development/README.md)
-- Supporting playbooks: 2D games, 3D games, apps and websites, AI agents, testing, security, and deployment.
-- Reusable templates: project brief and bug report.
+- [Main skill instructions](skills/jasmeet-3d-2d-game-development/SKILL.md)
+- [Skill package guide](skills/jasmeet-3d-2d-game-development/README.md)
+- [AAA realism and rendering](skills/jasmeet-3d-2d-game-development/references/aaa-realism-rendering.md)
+- [Characters and animation](skills/jasmeet-3d-2d-game-development/references/characters-animation.md)
+- [World building and vehicles](skills/jasmeet-3d-2d-game-development/references/world-building-vehicles.md)
+- [Performance and hardware budgets](skills/jasmeet-3d-2d-game-development/references/performance-hardware-budgets.md)
+- [Graphics quality checklist](skills/jasmeet-3d-2d-game-development/templates/graphics-quality-checklist.md)
+- [AAA-style vertical slice plan](skills/jasmeet-3d-2d-game-development/examples/vertical-slice-plan.md)
 
 The skill is designed for compatible AI coding agents that support the Agent Skills folder convention. It does not automatically install into every AI product; follow the host agent's installation and permissions requirements.
 
@@ -45,7 +48,11 @@ The skill is designed for compatible AI coding agents that support the Agent Ski
 3. Read the relevant workflow documentation.
 4. Start with a small task and test the result in your development environment.
 
-Engine-specific setup instructions and working examples will be added as the project develops.
+## AAA-style quality approach
+
+For high-fidelity projects, begin with a polished vertical slice instead of a huge open world. Choose Unreal Engine 5, Unity HDRP, or a more suitable pipeline based on target hardware and team needs. Validate art direction, original assets, PBR materials, lighting, animation, streaming, performance, and gameplay readability on actual target devices.
+
+Nanite, Lumen, Virtual Shadow Maps, World Partition, ray tracing, and volumetrics are tools—not automatic quality switches. A prompt or skill cannot guarantee GTA 6 / Call of Duty-level output; comparable ambition requires skilled production, original assets, iteration, and substantial testing.
 
 ## Planned repository structure
 
@@ -61,12 +68,14 @@ examples/   Demonstrations and sample projects
 
 Large models and assets should be downloaded separately when needed, not added as filler just to increase repository size. Record each asset's source, version, license, and usage restrictions. Check licenses before using assets in public or commercial projects.
 
-## Security
+## Security and intellectual property
 
 - Never commit API keys, access tokens, passwords, or private credentials.
 - Do not upload private photos or personal documents to this public repository.
 - Keep secrets in local environment variables or a secure secret manager.
-- Review third-party code, plugins, and assets before using them.
+- Create original characters, maps, logos, UI, missions, sounds, and assets.
+- Do not copy proprietary GTA, Call of Duty, or other commercial-game assets, code, maps, characters, audio, or branding.
+- Review third-party code, plugins, and asset licenses before use.
 
 ## Contributing
 
