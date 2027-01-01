@@ -27,6 +27,17 @@ See [AI Agent Automation](docs/AI-AGENT-AUTOMATION.md) for the planned agent wor
 
 The goal is to support reusable instructions that can be adapted for GitHub Copilot, Cursor, Claude Code, and other agents that read repository files. Each agent may require its own adapter and compatibility testing; support is not automatic.
 
+## Included AI skill
+
+The repository includes the **Jasmeet-3D-2D-Game-Development** Agent Skill.
+
+- Main skill instructions: [SKILL.md](skills/jasmeet-3d-2d-game-development/SKILL.md)
+- Skill package guide: [Skill README](skills/jasmeet-3d-2d-game-development/README.md)
+- Supporting playbooks: 2D games, 3D games, apps and websites, AI agents, testing, security, and deployment.
+- Reusable templates: project brief and bug report.
+
+The skill is designed for compatible AI coding agents that support the Agent Skills folder convention. It does not automatically install into every AI product; follow the host agent's installation and permissions requirements.
+
 ## Getting started
 
 1. Clone this repository.
