@@ -19,6 +19,10 @@ Provide reusable workflows and instructions for developers and AI coding agents 
 - **Asset pipeline:** workflows for GLB/glTF, FBX, OBJ, and USDZ where supported by the chosen tools.
 - **Quality:** debugging, profiling, optimization, accessibility, and testing.
 
+## AI-agent automation
+
+See [AI Agent Automation](docs/AI-AGENT-AUTOMATION.md) for the planned agent workflow, build/test automation, integrations, and safety checkpoints.
+
 ## AI-agent compatibility
 
 The goal is to support reusable instructions that can be adapted for GitHub Copilot, Cursor, Claude Code, and other agents that read repository files. Each agent may require its own adapter and compatibility testing; support is not automatic.
